@@ -1,0 +1,118 @@
+A) Business & CRM Solutions
+1. WhatsApp CRM System
+2. Multi-Account WhatsApp CRM
+3. Sales & Inventory Management System
+4. POS Billing Software
+5. Retail POS System
+6. Restaurant POS System
+7. Pharmacy Billing & POS System
+8. HRMS – Human Resource Management System
+9. Payroll Management System
+10. Loan Management System
+11. Gym Membership Management System
+12. Advocate / Lawyer Case Management System
+13. Appointment Booking System
+14.Clinic Management System
+15. Hospital Management System
+16.Courier & Logistics Management System
+17. Fleet Management System
+18. Property / Tenant Management System
+19. Apartment Management System
+20. Garage Management System
+21.Car Wash Management System
+22. Tailor Shop Management System
+23. Salon & Spa Management Software
+24. Laundry Shop Management System
+25. Restaurant & Table Booking System
+B) Marketplace & E-Commerce
+26. Single Vendor E-commerce Website
+27.Multi Vendor Marketplace (Amazon-style)
+28.Classifieds Website (OLX-style)
+29. Grocery E-commerce Website
+30. Pharmacy E-commerce Website
+31. On-Demand Services Website (UrbanClap Concept)
+32.Car Rental Website
+33. Hotel Booking Website
+34. Bus Booking Website
+35. Tour & Travel Booking Portal
+36. Real Estate Listing Portal
+37.Job Portal System
+38. Freelancers Marketplace (Fiverr-style)
+39.Digital Product Marketplace
+40.Crowdfunding Website
+41.Money Transfer Website (PayPal Concept)
+42.Dating Website System
+43. OTT Streaming Platform
+44.Car Listing Portal
+C) Education & Learning
+45. Online Learning Management System (LMS)
+46. School Management System
+47. Library Management System
+48. Online Exam Portal
+49.Coaching Institute Management System
+50.Course Selling Website
+D) SAAS Products
+51. Email & SMS Marketing SaaS
+52. WhatsApp Marketing SaaS
+53.CRM SaaS Platform
+54. Project Management SaaS
+55. Invoice & Billing SaaS
+56. Ticketing & Helpdesk SaaS
+57.Chatbot Automation SaaS
+E) Portal & CMS Solutions
+58. News Portal / Magazine Website
+59. Blogging / Personal Portfolio Website
+60.Corporate Business Website
+61. NGO / Charity Website
+62.Multipurpose CMS Website
+63.Church / Temple Website
+64. Event Management Website
+65.Matrimonial Website
+66. Social Networking Website
+67.Chat Rooms / Private Chat Portal
+F) Creative & Media
+68. Video Hosting & Streaming Platform
+69.Music Streaming System
+70. Photography Portfolio Website
+71. Wedding Website Templates
+72.Media Agency Website
+73. Film / Artist Booking Portal
+G) Booking & Service Websites
+74.Doctor Appointment Portal
+75. Beauty Parlour Booking Website
+76. Home Services Booking Website
+77.Car & Bike Service Booking Website
+78. Fitness Trainer Booking System
+79. Tutor Booking Platform
+H) Finance & Business Tools
+80. Accounting & GST Billing Software
+81. Inventory & Stock Control System
+82. Vendor & Supplier Management System
+83. Asset Management Software
+84. Wallet / Payment Gateway Integration
+85. Subscription Management System
+86. Recharging Portal (Prepaid Services)
+87.Mutual Fund Advisory Website
+88. Insurance Agent CRM Portal
+I) Security & Utility Systems
+89. Website Firewall & Anti-Spam Software
+90.Multi-factor Authentication System
+91. Admin Dashboard Template
+92. File Management System
+93. QR Code-Based Attendance System
+94. Parking Management System
+95. Visitor Management System
+J) AI & Automation Services (NanoFlows Special)
+96. AI Lead Generation System
+97. AI Follow-Up Automation System
+98. AI IVR Telecalling System
+99. AI Chatbot for Sales & Support
+100. AI Business Dashboard & Workflow System
+101. AI WhatsApp Automation
+102. AI-Powered E-commerce Tools
+103. AI Content Generation Tool
+104. AI Social Media Marketing System
+
+
+
+
